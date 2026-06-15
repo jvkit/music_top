@@ -1,0 +1,534 @@
+{
+  "version": "1.0.0",
+  "source": "netease",
+  "charts": [
+    {
+      "id": 19723756,
+      "name": "飙升榜",
+      "description": "云音乐中每天热度上升最快的100首单曲，每日更新。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 3778678,
+      "name": "热歌榜",
+      "description": "云音乐用户一周内收听所有线上歌曲官方TOP排行榜，每日更新。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 3779629,
+      "name": "新歌榜",
+      "description": "云音乐用户一周内收听所有新歌（一月内最新发行）官方TOP排行榜，每天更新。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 2884035,
+      "name": "原创榜",
+      "description": "云音乐独立原创音乐人作品官方榜单，以推荐优秀原创作品为目的。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 71384707,
+      "name": "网易云古典榜",
+      "description": "网易云用户一周内收听所有古典音乐官方TOP排行榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 1978921795,
+      "name": "网易云电音榜",
+      "description": "网易云用户一周内收听电子音乐官方TOP排行榜。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 991319590,
+      "name": "网易云中文说唱榜",
+      "description": "网易云原创说唱音乐人作品官方榜单。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 14028249541,
+      "name": "网易云全球说唱榜",
+      "description": "聚焦华语地区以外的优秀说唱作品。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 5059642708,
+      "name": "网易云国风榜",
+      "description": "网易云用户一周内收听所有国风歌曲官方TOP排行榜。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 5059633707,
+      "name": "网易云摇滚榜",
+      "description": "网易云用户一周内收听所有摇滚歌曲官方TOP排行榜。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 5059661515,
+      "name": "网易云民谣榜",
+      "description": "网易云用户一周内收听所有民谣歌曲官方TOP排行榜。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 2809513713,
+      "name": "网易云欧美热歌榜",
+      "description": "网易云用户一周内收听所有欧美歌曲官方TOP排行榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 2809577409,
+      "name": "网易云欧美新歌榜",
+      "description": "网易云用户一周内收听所有欧美新歌官方TOP排行榜。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12225155968,
+      "name": "欧美R&B榜",
+      "description": "网易云用户一周内收听节奏布鲁斯（R&B）官方TOP排行榜。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 71385702,
+      "name": "网易云ACG榜",
+      "description": "网易云用户一周内收听所有ACG音乐官方TOP排行榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 3001835560,
+      "name": "网易云ACG动画榜",
+      "description": "网易云中每天热度上升最快的ACG动画单曲。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 3001795926,
+      "name": "网易云ACG游戏榜",
+      "description": "网易云中每天热度上升最快的ACG游戏单曲。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 3001890046,
+      "name": "网易云ACG VOCALOID榜",
+      "description": "网易云中每天热度上升最快的ACG VOCALOID单曲。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 5059644681,
+      "name": "网易云日语榜",
+      "description": "网易云用户一周内收听所有日语歌曲官方TOP排行榜。",
+      "update_frequency": "每周二更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 745956260,
+      "name": "网易云韩语榜",
+      "description": "网易云用户一周内收听所有韩语歌曲官方TOP排行榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 6732051320,
+      "name": "俄语榜",
+      "description": "网易云音乐用户一周内收听所有俄罗斯语歌曲官方TOP排行榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7095271308,
+      "name": "泰语榜",
+      "description": "网易云音乐用户一周内收听所有泰语歌曲官方TOP排行榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 6732014811,
+      "name": "越南语榜",
+      "description": "网易云音乐用户一周内收听所有越南语歌曲官方TOP排行榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 6688069460,
+      "name": "听歌识曲榜",
+      "description": "网易云音乐站内歌曲按用户“听歌识曲”次数排列。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 6723173524,
+      "name": "网络热歌榜",
+      "description": "网罗一周热门网络歌曲。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 5338990334,
+      "name": "潜力爆款榜",
+      "description": "全民一起PICK潜力好歌。",
+      "update_frequency": "每周二更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8246775932,
+      "name": "实时热度榜",
+      "description": "云音乐中实时热度上升最快的100首单曲，每小时更新。",
+      "update_frequency": "每小时更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 9651277674,
+      "name": "AI歌曲榜",
+      "description": "精心挑选每日最新最热AI生成歌曲。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 1,
+      "name": "歌手榜-华语",
+      "description": "华语歌手排行榜。",
+      "update_frequency": "每天更新",
+      "type": "artist",
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "歌手榜-欧美",
+      "description": "欧美歌手排行榜。",
+      "update_frequency": "每天更新",
+      "type": "artist",
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "name": "歌手榜-韩国",
+      "description": "韩国歌手排行榜。",
+      "update_frequency": "每天更新",
+      "type": "artist",
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "name": "歌手榜-日本",
+      "description": "日本歌手排行榜。",
+      "update_frequency": "每天更新",
+      "type": "artist",
+      "enabled": true
+    },
+    {
+      "id": 13372522766,
+      "name": "潮流风向榜",
+      "description": "精心挑选云音乐极具声量的音乐作品，呈现歌曲真实热度趋势，榜单每日更新。",
+      "update_frequency": "每日更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12911403728,
+      "name": "音乐合伙人推荐榜",
+      "description": "音乐合伙人近一个月内推荐过的歌曲官方 TOP 排行榜。",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12911589513,
+      "name": "音乐合伙人热歌榜",
+      "description": "音乐合伙人近一周评定过的高分热歌官方 TOP 排行榜。",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12911619970,
+      "name": "音乐合伙人留名榜",
+      "description": "音乐合伙人近一个月内留名过的所有歌曲官方 TOP 排行榜。",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12911379734,
+      "name": "音乐合伙人高分新歌榜",
+      "description": "音乐合伙人近期评定过的所有新歌（一个月内最新发行）官方 TOP 排行榜。",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12768855486,
+      "name": "音乐合伙人高分榜",
+      "description": "音乐合伙人的高分歌曲官方榜单，收录近半年来获得音乐合伙人高分推荐的 TOP100 首歌曲。",
+      "update_frequency": "每日更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 5453912201,
+      "name": "黑胶VIP爱听榜",
+      "description": "云音乐站内会员播放热度 TOP100 的歌曲。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 180106,
+      "name": "UK排行榜周榜",
+      "description": "UK 排行榜。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 60198,
+      "name": "美国Billboard榜",
+      "description": "美国 Billboard 排行榜。",
+      "update_frequency": "每周三更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 3812895,
+      "name": "Beatport全球电子舞曲榜",
+      "description": "Beatport 全球电子舞曲排行榜 TOP100。",
+      "update_frequency": "每周三更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 21845217,
+      "name": "KTV唛榜",
+      "description": "基于全国超过 200 家 KTV 点歌平台真实数据的当红歌曲榜单。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 60131,
+      "name": "日本Oricon榜",
+      "description": "日本 Oricon 数字单曲周榜。",
+      "update_frequency": "每天更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 27135204,
+      "name": "法国 NRJ Vos Hits 周榜",
+      "description": "法国 NRJ 电台本土热门歌曲排行。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 6886768100,
+      "name": "中文慢摇DJ榜",
+      "description": "中文慢摇 DJ 官方歌曲榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 6939992364,
+      "name": "俄罗斯top hit流行音乐榜",
+      "description": "根据俄罗斯及全球 400 多个无线广播播放量和 YouTube 播放量计算的流行榜。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7356827205,
+      "name": "BEAT排行榜",
+      "description": "近一周内热门 Beat 作品官方榜。",
+      "update_frequency": "每周四更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7325478166,
+      "name": "星云榜",
+      "description": "精心评审、专业推荐的宝藏新歌榜。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7603212484,
+      "name": "LOOK直播歌曲榜",
+      "description": "LOOK 直播近 7 日热度最高的前 50 首歌曲。",
+      "update_frequency": "每周二更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7775163417,
+      "name": "赏音榜",
+      "description": "以用户对歌曲互动热度为核心，综合数据排名取前 100 名的潜力好歌榜。",
+      "update_frequency": "每日更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7785123708,
+      "name": "黑胶VIP新歌榜",
+      "description": "云音乐站内播放热度 TOP50 的 7 日内新晋会员歌曲。",
+      "update_frequency": "每日更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7785066739,
+      "name": "黑胶VIP热歌榜",
+      "description": "云音乐站内播放和付费热度 TOP50 的会员歌曲。",
+      "update_frequency": "每日更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 7785091694,
+      "name": "黑胶VIP爱搜榜",
+      "description": "云音乐站内会员搜索播放热度 TOP50 的歌曲。",
+      "update_frequency": "每日更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8537588450,
+      "name": "喜力®星电音派对潮音榜",
+      "description": "《星电音联盟》歌曲官方榜单。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8661209031,
+      "name": "乐夏榜",
+      "description": "综艺《乐队的夏天3》官方榜单。",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8703179781,
+      "name": "特斯拉车友爱听榜",
+      "description": "",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8703052295,
+      "name": "理想车友爱听榜",
+      "description": "",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8702582160,
+      "name": "比亚迪车友爱听榜",
+      "description": "",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8703220480,
+      "name": "蔚来车友爱听榜",
+      "description": "",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8702982391,
+      "name": "极氪车友爱听榜",
+      "description": "",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 8532443277,
+      "name": "蛋仔派对听歌榜",
+      "description": "网易《蛋仔派对》官方榜单。",
+      "update_frequency": "每周五更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 10131772880,
+      "name": "昊铂车友爱听榜",
+      "description": "",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 10162841534,
+      "name": "埃安车友爱听榜",
+      "description": "埃安车友平时都在听什么？",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12344472377,
+      "name": "黑胶VIP限免榜",
+      "description": "云音乐站内热度最高的限免播放歌曲 TOP50。",
+      "update_frequency": "每日更新",
+      "type": "playlist",
+      "enabled": true
+    },
+    {
+      "id": 12717025277,
+      "name": "吉利车友爱听榜",
+      "description": "",
+      "update_frequency": "每周一更新",
+      "type": "playlist",
+      "enabled": true
+    }
+  ]
+}
